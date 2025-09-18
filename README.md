@@ -81,18 +81,18 @@ The project contains **four report pages**:
 
 │-- data/
 
-│ │-- customers.csv
+ │-- customers.csv
 
-│ │-- data_dictionary.csv
+ │-- data_dictionary.csv
 
-│ │-- exchange_rates.csv
+ │-- exchange_rates.csv
 
-│ │-- products.csv
+ │-- products.csv
 
-│ │-- sales.csv
+ │-- sales.csv
 
-│ │-- stores.csv
-│
+ │-- stores.csv
+
 │-- mavens_electronics.pbix # Power BI project file
 
 │-- customers_insights.png # Customers dashboard screenshot
