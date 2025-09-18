@@ -78,16 +78,27 @@ The project contains **four report pages**:
 
 ## 📂 Project Structure  
 /Mavens-Electronics-PowerBI
+
 │-- data/
+
 │ │-- customers.csv
+
 │ │-- data_dictionary.csv
+
 │ │-- exchange_rates.csv
+
 │ │-- products.csv
+
 │ │-- sales.csv
+
 │ │-- stores.csv
 │
 │-- mavens_electronics.pbix # Power BI project file
+
 │-- customers_insights.png # Customers dashboard screenshot
+
 │-- mavens_electronics_overview.png # Overview dashboard screenshot
+
 │-- products_insight.png # Products dashboard screenshot
+
 │-- README.md # Project documentation
