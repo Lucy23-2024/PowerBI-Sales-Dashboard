@@ -3,7 +3,7 @@ Interactive Power BI dashboard for analyzing global electronics sales, products,
 
 # Mavens Electronics Power BI Project  
 
-## 📌 Project Overview  
+## Project Overview  
 This project analyzes **Mavens Electronics sales, products, customers, and stores** data using **Power BI**.  
 The dashboards provide insights into revenue, profit, customer demographics, product performance, and regional sales distribution.  
 
@@ -15,7 +15,7 @@ The project contains **four report pages**:
 
 ---
 
-## 📊 Dashboards  
+## Dashboards  
 
 ### 1. Overview  
 - Total Revenue: **$55.76M** (+1.9% YoY)  
@@ -60,7 +60,7 @@ The project contains **four report pages**:
 
 ---
 
-## 🚀 Key Insights  
+## Key Insights  
 1. Revenue and profit are stable with modest growth.  
 2. **Computers and Home Appliances** are core revenue drivers.  
 3. Customer base is concentrated in **North America** and **old-aged buyers**.  
@@ -69,14 +69,14 @@ The project contains **four report pages**:
 
 ---
 
-## 🛠️ Tools Used  
+## Tools Used  
 - **Power BI Desktop** for data modeling and visualization  
 - **Power BI Service** for publishing and sharing dashboards  
 - GitHub for project versioning and documentation  
 
 ---
 
-## 📂 Project Structure  
+## Project Structure  
 /Mavens-Electronics-PowerBI
 
 │-- data/
